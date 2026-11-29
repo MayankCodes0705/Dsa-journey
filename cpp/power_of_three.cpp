@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/power-of-three/
 // Synced by: LinkCode
-// Date: 11/29/2026, 12:41:45 PM
+// Date: 11/29/2026, 12:42:00 PM
 // ======================================
 
 
