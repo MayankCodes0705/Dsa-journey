@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/path-with-minimum-effort/
 // Synced by: LinkCode
-// Date: 11/30/2026, 8:26:12 PM
+// Date: 11/30/2026, 8:26:53 PM
 // ======================================
 
 
