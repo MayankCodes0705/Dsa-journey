@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/
 // Synced by: LinkCode
-// Date: 12/4/2026, 6:52:13 PM
+// Date: 12/4/2026, 6:52:20 PM
 // ======================================
 
 
