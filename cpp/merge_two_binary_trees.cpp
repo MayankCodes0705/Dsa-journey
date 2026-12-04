@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/merge-two-binary-trees/
 // Synced by: LinkCode
-// Date: 12/3/2026, 8:25:14 PM
+// Date: 12/4/2026, 6:10:00 PM
 // ======================================
 
 
