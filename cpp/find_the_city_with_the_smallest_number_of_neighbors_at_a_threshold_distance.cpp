@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/
 // Synced by: LinkCode
-// Date: 12/7/2026, 8:29:42 PM
+// Date: 12/7/2026, 8:32:35 PM
 // ======================================
 
 
@@ -29,13 +29,13 @@ public:
             dist[v][u] = w;
         }
 
-        for(int k = 0; k < n; k++) {
+        for(int via = 0; via < n; via++) {
             for(int i = 0; i < n; i++) {
                 for(int j = 0; j < n; j++) {
 
-                    if(dist[i][k] != INF && dist[k][j] != INF) {
+                    if(dist[i][via] != INF && dist[via][j] != INF) {
                         dist[i][j] = min(dist[i][j],
-                                         dist[i][k] + dist[k][j]);
+                                         dist[i][via] + dist[via][j]);
                     }
                 }
             }
