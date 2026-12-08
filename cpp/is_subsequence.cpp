@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/is-subsequence/
 // Synced by: LinkCode
-// Date: 12/8/2026, 9:17:47 PM
+// Date: 12/8/2026, 9:18:15 PM
 // ======================================
 
 
