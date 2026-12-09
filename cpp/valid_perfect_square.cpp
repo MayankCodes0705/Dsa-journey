@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/valid-perfect-square/
 // Synced by: LinkCode
-// Date: 12/9/2026, 9:15:08 PM
+// Date: 12/9/2026, 9:15:20 PM
 // ======================================
 
 
