@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/swim-in-rising-water/
 // Synced by: LinkCode
-// Date: 12/10/2026, 8:26:20 PM
+// Date: 12/10/2026, 8:32:17 PM
 // ======================================
 
 
@@ -11,6 +11,7 @@
 class Solution {
 public:
     int swimInWater(vector<vector<int>>& grid) {
+
         int n = grid.size();
 
         priority_queue<
@@ -19,7 +20,9 @@ public:
             greater<pair<int, pair<int,int>>>
         > pq;
 
-        vector<vector<int>> vis(n, vector<int>(n, 0));
+        vector<vector<int>> dist(n, vector<int>(n, INT_MAX));
+
+        dist[0][0] = grid[0][0];
 
         pq.push({grid[0][0], {0, 0}});
 
@@ -27,25 +30,34 @@ public:
         int dc[] = {0, 0, -1, 1};
 
         while (!pq.empty()) {
-            auto [time, pos] = pq.top();
+
+            int time = pq.top().first;
+            int r = pq.top().second.first;
+            int c = pq.top().second.second;
+
             pq.pop();
 
-            int r = pos.first;
-            int c = pos.second;
+            if (time > dist[r][c])
+                continue;
 
-            if (vis[r][c]) continue;
-            vis[r][c] = 1;
-
-            if (r == n - 1 && c == n - 1)
+            if (r == n-1 && c == n-1)
                 return time;
 
             for (int i = 0; i < 4; i++) {
+
                 int nr = r + dr[i];
                 int nc = c + dc[i];
 
-                if (nr >= 0 && nc >= 0 && nr < n && nc < n && !vis[nr][nc]) {
+                if (nr >= 0 && nc >= 0 && nr < n && nc < n) {
+
                     int newTime = max(time, grid[nr][nc]);
-                    pq.push({newTime, {nr, nc}});
+
+                    if (newTime < dist[nr][nc]) {
+
+                        dist[nr][nc] = newTime;
+
+                        pq.push({newTime, {nr, nc}});
+                    }
                 }
             }
         }
