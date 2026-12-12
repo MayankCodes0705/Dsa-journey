@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/rectangle-overlap/
 // Synced by: LinkCode
-// Date: 12/12/2026, 9:50:38 PM
+// Date: 12/12/2026, 9:51:18 PM
 // ======================================
 
 
