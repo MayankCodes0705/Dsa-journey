@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/height-checker/
 // Synced by: LinkCode
-// Date: 12/13/2026, 7:04:59 PM
+// Date: 12/13/2026, 7:05:13 PM
 // ======================================
 
 
