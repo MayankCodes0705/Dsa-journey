@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/
 // Synced by: LinkCode
-// Date: 12/17/2026, 8:42:49 PM
+// Date: 12/18/2026, 9:39:02 AM
 // ======================================
 
 
