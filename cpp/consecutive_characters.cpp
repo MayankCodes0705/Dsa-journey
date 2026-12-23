@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/consecutive-characters/
 // Synced by: LinkCode
-// Date: 12/23/2026, 8:53:03 PM
+// Date: 12/23/2026, 8:53:08 PM
 // ======================================
 
 
