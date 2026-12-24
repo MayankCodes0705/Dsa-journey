@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/
 // Synced by: LinkCode
-// Date: 12/24/2026, 9:14:13 PM
+// Date: 12/24/2026, 9:14:37 PM
 // ======================================
 
 
