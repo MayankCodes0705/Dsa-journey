@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/
 // Synced by: LinkCode
-// Date: 12/25/2026, 6:47:35 PM
+// Date: 12/25/2026, 6:47:41 PM
 // ======================================
 
 
