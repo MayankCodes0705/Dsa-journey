@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/number-of-good-pairs/
 // Synced by: LinkCode
-// Date: 12/26/2026, 6:10:33 PM
+// Date: 12/26/2026, 6:10:39 PM
 // ======================================
 
 
