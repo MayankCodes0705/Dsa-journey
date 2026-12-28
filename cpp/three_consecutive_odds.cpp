@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/three-consecutive-odds/
 // Synced by: LinkCode
-// Date: 12/28/2026, 7:13:59 PM
+// Date: 12/28/2026, 7:14:13 PM
 // ======================================
 
 
