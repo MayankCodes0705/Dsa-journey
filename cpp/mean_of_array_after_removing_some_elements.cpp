@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/mean-of-array-after-removing-some-elements/
 // Synced by: LinkCode
-// Date: 12/31/2026, 8:01:43 PM
+// Date: 12/31/2026, 8:01:48 PM
 // ======================================
 
 
