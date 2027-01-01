@@ -3,7 +3,7 @@
 // Language: cpp
 // Link: https://leetcode.com/problems/maximum-repeating-substring/
 // Synced by: LinkCode
-// Date: 1/1/2027, 7:39:01 PM
+// Date: 1/1/2027, 7:39:07 PM
 // ======================================
 
 
